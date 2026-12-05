@@ -40,7 +40,7 @@ function revealNow(){ document.querySelectorAll('.hero .reveal').forEach(el => e
 const cv = document.getElementById('sparks'), cx = cv.getContext('2d'); let W,H,ps=[];
 function size(){ W = cv.width = innerWidth; H = cv.height = innerHeight; }
 addEventListener('resize', size); size();
-for (let i=0;i<46;i++) ps.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.4,v:Math.random()*.35+.1,a:Math.random()*Math.PI*2});
+for (let i=0;i<18;i++) ps.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.8+.4,v:Math.random()*.35+.1,a:Math.random()*Math.PI*2});
 (function loop(){
   cx.clearRect(0,0,W,H);
   for (const p of ps){
