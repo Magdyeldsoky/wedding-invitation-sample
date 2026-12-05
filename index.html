@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نموذج دعوة زفاف | عينة أعمال</title>
+<meta name="description" content="نموذج موقع دعوة زفاف تفاعلي بالعربية: مظروف متحرك، عد تنازلي، قصة، تفاصيل الحفل ونموذج حضور. عينة أعمال واجهات أمامية.">
+<meta name="theme-color" content="#14110f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="sparks" aria-hidden="true"></canvas>
+
+<div id="intro" class="intro">
+  <div class="intro-glow"></div>
+  <button id="envelope" class="envelope" aria-label="افتح الدعوة">
+    <span class="env-back"></span>
+    <span class="env-card"><em>دعوة زفاف</em><strong>العريس &amp; العروسة</strong></span>
+    <span class="env-front"></span>
+    <span class="env-flap"></span>
+    <span class="env-seal">&#10084;</span>
+  </button>
+  <p class="intro-hint">المس المظروف لفتح الدعوة</p>
+</div>
+
+<nav class="nav" id="nav">
+  <a href="#top">الرئيسية</a><a href="#story">القصة</a><a href="#details">التفاصيل</a><a href="#gallery">الصور</a><a href="#rsvp">تأكيد الحضور</a>
+</nav>
+
+<main id="top">
+  <section class="hero">
+    <div class="orb o1"></div><div class="orb o2"></div>
+    <p class="kicker reveal">&#10022; بكل الحب ندعوكم &#10022;</p>
+    <p class="sub reveal">لمشاركتنا أجمل أيام العمر في حفل زفاف</p>
+    <h1 class="names reveal">
+      <span id="groom">العريس</span>
+      <i class="amp"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2 0 3.8 1.1 5.4 3 1.6-1.9 3.4-3 5.4-3 3.600 0 5.700 3.700 4.200 7.200C19.500 16.400 12 21 12 21z"/></svg></i>
+      <span id="bride">العروسة</span>
+    </h1>
+    <p class="date-pill reveal" id="datePill">اليوم &middot; الشهر &middot; السنة</p>
+    <div class="countdown reveal" id="countdown" aria-live="off">
+      <div><b id="cd-d">00</b><span>يوم</span></div>
+      <div><b id="cd-h">00</b><span>ساعة</span></div>
+      <div><b id="cd-m">00</b><span>دقيقة</span></div>
+      <div><b id="cd-s">00</b><span>ثانية</span></div>
+    </div>
+    <a href="#rsvp" class="btn reveal">تأكيد الحضور</a>
+    <div class="scroll-ind" aria-hidden="true"><span></span></div>
+  </section>
+
+  <section class="quote">
+    <div class="wrap reveal">
+      <svg class="orn" viewBox="0 0 200 20"><path d="M0 10h80M120 10h80" stroke="currentColor" fill="none"/><circle cx="100" cy="10" r="4" fill="currentColor"/></svg>
+      <blockquote>الحب ليس أن ننظر إلى بعضنا، بل أن ننظر معاً في اتجاه واحد</blockquote>
+      <svg class="orn" viewBox="0 0 200 20"><path d="M0 10h80M120 10h80" stroke="currentColor" fill="none"/><circle cx="100" cy="10" r="4" fill="currentColor"/></svg>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <h2 class="title reveal">حكايتنا</h2>
+    <div class="timeline">
+      <article class="tl reveal"><span class="dot"></span><time>البداية</time><h3>أول لقاء</h3><p>مكان لنص قصير يحكي كيف بدأت الحكاية بين العريس والعروسة.</p></article>
+      <article class="tl reveal"><span class="dot"></span><time>الطريق</time><h3>لحظات لا تُنسى</h3><p>مكان لنص قصير عن الذكريات والمواقف التي جمعتهما.</p></article>
+      <article class="tl reveal"><span class="dot"></span><time>القرار</time><h3>الخطوبة</h3><p>مكان لنص قصير عن اللحظة التي قررا فيها إكمال الحياة معاً.</p></article>
+      <article class="tl reveal"><span class="dot"></span><time>اليوم الموعود</time><h3>الزفاف</h3><p>ويبدأ فصل جديد، ونتمنى أن تكونوا جزءاً منه.</p></article>
+    </div>
+  </section>
+
+  <section id="details" class="details">
+    <h2 class="title reveal">تفاصيل الحفل</h2>
+    <div class="cards">
+      <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M7 2v3M17 2v3M3 9h18M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><h3>التاريخ</h3><p>اليوم، الشهر، السنة</p></div>
+      <div class="card reveal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>الموعد</h3><p>الساعة 00:00 مساءً</p></div>
+      <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.200 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.500"/></svg><h3>المكان</h3><p>اسم القاعة، المدينة</p></div>
+      <div class="card reveal"><svg viewBox="0 0 24 24"><path d="M12 3l2.600 5.600 6 .7-4.500 4.100 1.200 6L12 16.400 6.700 19.400l1.200-6L3.400 9.300l6-.7z"/></svg><h3>الملابس</h3><p>أنيقة، ودرجات الذهبي مرحّب بها</p></div>
+    </div>
+    <div class="map reveal"><span>مكان لخريطة الموقع</span></div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2 class="title reveal">لحظات</h2>
+    <div class="grid">
+      <figure class="ph reveal p1"><span>صورة</span></figure>
+      <figure class="ph reveal p2"><span>صورة</span></figure>
+      <figure class="ph reveal p3"><span>صورة</span></figure>
+      <figure class="ph reveal p4"><span>صورة</span></figure>
+      <figure class="ph reveal p5"><span>صورة</span></figure>
+    </div>
+  </section>
+
+  <section id="rsvp" class="rsvp">
+    <h2 class="title reveal">تأكيد الحضور</h2>
+    <form id="rsvpForm" class="form reveal" novalidate>
+      <label>الاسم<input id="fName" type="text" placeholder="اكتب اسمك" required></label>
+      <label>عدد الحضور
+        <select id="fCount"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </label>
+      <div class="choice">
+        <label><input type="radio" name="att" value="yes" checked><span>سأحضر بإذن الله</span></label>
+        <label><input type="radio" name="att" value="no"><span>أعتذر عن الحضور</span></label>
+      </div>
+      <label>رسالة تهنئة<textarea id="fMsg" rows="3" placeholder="اكتب أمنياتك"></textarea></label>
+      <button class="btn" type="submit">إرسال</button>
+      <p class="note" id="formNote" role="status"></p>
+    </form>
+    <p class="demo-note reveal">النموذج تجريبي ولا يرسل أي بيانات.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <svg class="orn" viewBox="0 0 200 20"><path d="M0 10h80M120 10h80" stroke="currentColor" fill="none"/><circle cx="100" cy="10" r="4" fill="currentColor"/></svg>
+  <p>بحبّ، العريس &amp; العروسة</p>
+  <small>نموذج دعوة زفاف: عينة أعمال واجهات أمامية، HTML / CSS / JavaScript</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
