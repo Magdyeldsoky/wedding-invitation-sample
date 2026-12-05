@@ -27,7 +27,7 @@ section{padding:5.5rem 1.2rem}
 .env-front{clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%)}
 .env-front{background:linear-gradient(160deg,#c9a45c,#a98639)}
 .env-flap{left:0;right:0;top:0;height:58%;background:linear-gradient(180deg,#d8b872,#b8934a);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .7s;z-index:4}
-.env-seal{left:50%;top:50%;width:46px;height:46px;margin:-23px -23px 0 0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d94f5c,#8c1f2c);color:#fff;display:grid!important;place-items:center;z-index:5;box-shadow:0 4px 12px #0008;transition:opacity .4s}
+.env-seal{left:50%;top:50%;width:46px;height:46px;margin:0;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#d94f5c,#8c1f2c);color:#fff;display:grid!important;place-items:center;z-index:5;box-shadow:0 4px 12px #0008;transition:opacity .4s}
 .envelope.open{animation:none}
 .envelope.open .env-flap{transform:rotateX(180deg);z-index:1}
 .envelope.open .env-seal{opacity:0}
@@ -115,3 +115,24 @@ select option{background:var(--ink)}
 .reveal.in{opacity:1;transform:none}
 @media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:110px}.p1,.p2,.p3,.p4,.p5{grid-column:span 1;grid-row:span 1}.p1,.p5{grid-column:span 2}.countdown div{width:64px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+
+/* decorative layer */
+.pattern{position:absolute;inset:0;z-index:-1;opacity:.5;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23c9a45c' stroke-opacity='.16' stroke-width='1'%3E%3Cpath d='M40 4l9 21 21-9-9 21 21 9-21 9 9 21-21-9-9 21-9-21-21 9 9-21-21-9 21-9-9-21 21 9z'/%3E%3Ccircle cx='40' cy='40' r='7'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:radial-gradient(ellipse at center,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at center,#000 20%,transparent 75%)}
+.quote{position:relative}
+.frame{position:absolute;inset:18px;pointer-events:none;border:1px solid #c9a45c40;border-radius:6px;z-index:0}
+.frame:after{content:"";position:absolute;inset:7px;border:1px solid #c9a45c1f;border-radius:3px}
+.corner{position:absolute;width:clamp(70px,14vw,130px);height:auto;color:var(--gold);opacity:.85}
+.corner.c-tl{top:-2px;left:-2px;transform:scaleX(-1)}.corner.c-tr{top:-2px;right:-2px}
+.corner.c-bl{bottom:-2px;left:-2px;transform:scale(-1,-1)}.corner.c-br{bottom:-2px;right:-2px;transform:scaleY(-1)}
+.rings{margin-bottom:.4rem;filter:drop-shadow(0 4px 14px #c9a45c55);animation:float 4s ease-in-out infinite}
+.flower{width:140px;height:24px;color:var(--gold);display:block;margin:-1.6rem auto 2.4rem}
+.rsvp .flower,.gallery .flower,.details .flower,.story .flower{margin-top:-1.8rem}
+.hero>*:not(.frame):not(.pattern):not(.orb){position:relative;z-index:1}
+.hero .scroll-ind{position:absolute}
+.ec{position:absolute;width:26px;height:26px;border:1px solid #c9a45c;opacity:.7}
+.ec1{top:6px;right:6px;border-left:0;border-bottom:0}.ec2{bottom:6px;left:6px;border-right:0;border-top:0}
+.tl:nth-child(odd){background:linear-gradient(135deg,#c9a45c10,#ffffff05)}
+.card{position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:6px;border:1px solid #c9a45c22;border-radius:15px;pointer-events:none}
+.petal{position:fixed;top:-30px;width:14px;height:18px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#f0dba6aa,#c9a45c66);z-index:1;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}

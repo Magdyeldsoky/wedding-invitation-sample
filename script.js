@@ -61,3 +61,11 @@ document.getElementById('rsvpForm').addEventListener('submit', e => {
   note.textContent = yes ? 'شكراً ' + n + '، تم تسجيل حضورك (نموذج تجريبي)' : 'شكراً ' + n + '، وصلتنا رسالتك (نموذج تجريبي)';
   e.target.reset();
 });
+
+// Falling petals
+for (let i=0;i<14;i++){
+  const p=document.createElement('i'); p.className='petal';
+  p.style.left=Math.random()*100+'vw'; p.style.setProperty('--dx',(Math.random()*160-80)+'px');
+  p.style.animationDuration=(10+Math.random()*10)+'s'; p.style.animationDelay=(-Math.random()*14)+'s';
+  p.style.transform='scale('+(.6+Math.random()*.8)+')'; document.body.appendChild(p);
+}
